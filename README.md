@@ -2,8 +2,6 @@
 
 hi my name is travie.
 
-![e](IMG_2182.png)
-
 please interact with caution/care at all times, i would really appreciate it. since im not doing so great right now.
 
 basic dni, certain people dni, you know who you are.
@@ -11,6 +9,10 @@ basic dni, certain people dni, you know who you are.
 i have undiagnosed bpd, be cautious before trying to befriend me, and understand that i will have episodes.
 
 i have attachment issues so please acknowledge that.
+
+
+![e](IMG_2182.png)
+
 <!--
 **creepwentz/creepwentz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
