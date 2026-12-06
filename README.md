@@ -1,6 +1,8 @@
 ![a](IMG_2155.gif)
 hi my name is travie.
+
 please interact with caution or care at all times, i would really appreciate it. since im not doing so great right now.
+
 basic dni, you know who you are, so dont even try to interact with me.
 
 <!--
