@@ -5,6 +5,8 @@ please interact with caution/care at all times, i would really appreciate it. si
 
 basic dni, certain people dni, you know who you are.
 
+i have undiagnosed bpd, be cautious before trying to befriend me, and understand that i will have episodes.
+
 <!--
 **creepwentz/creepwentz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
